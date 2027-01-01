@@ -26,11 +26,16 @@ ul{padding-left:20px;margin:6px 0}li{margin:4px 0}
 th{background:#1E4D4A;color:#fff;text-align:left;padding:6px 7px;vertical-align:top}td{border:1px solid #D6DDD9;padding:6px 7px;vertical-align:top}
 tr:nth-child(even) td{background:#FAFBF9}
 .en{cursor:pointer;border-bottom:1px dotted #9DB8AF}.en:active{background:#E8F1EC}
-.tr{display:block;font-style:italic;font-size:.85em;color:#6B6B6B;margin:1px 0 3px}
-body.gizli .tr{display:none}
+.tr{display:none;font-style:italic;font-size:.85em;color:#6B6B6B;margin:1px 0 3px}
+body.trpre .tr{display:block}
+body.trpost .body .tr{display:block}
+body.trpost .q[data-done] .tr{display:block}
 .q .tr{margin:5px 0 0;font-size:.82em}
 .bar{display:flex;gap:8px;align-items:center;margin:4px 0 10px;font-size:14px;color:#555;flex-wrap:wrap}
-.bar label{display:flex;gap:6px;align-items:center;background:#fff;padding:6px 10px;border-radius:10px;cursor:pointer}
+.bar .sgl{color:#1E4D4A;white-space:nowrap}
+.sg{display:flex;gap:6px;flex:1;min-width:230px;max-width:420px}
+.sg button{flex:1;font:inherit;font-weight:700;font-size:13.5px;padding:7px 6px;border:2px solid #1E4D4A;background:#fff;color:#1E4D4A;border-radius:10px;cursor:pointer}
+.sg button.on{background:#1E4D4A;color:#fff}
 .q{background:#fff;border-radius:14px;padding:12px 14px;margin:0 0 10px;box-shadow:0 1px 3px #0001}
 .q .s{font-size:16.5px}.q .n{font-weight:700;color:#D94F3D;margin-right:4px}
 .q input.bl{font:inherit;font-size:16px;width:9.5em;max-width:100%;padding:3px 6px;border:0;border-bottom:2px solid #9DB8AF;background:#F4F8F6;border-radius:6px 6px 0 0;margin:2px 3px}.q .b{margin-top:10px}.bos{font-weight:700;letter-spacing:1px;color:#1E4D4A}.opts{display:grid;gap:7px;margin-top:10px}.opt{font:inherit;font-size:15.5px;text-align:left;padding:10px 12px;border:2px solid #D6DDD9;border-radius:12px;background:#fff;color:#1d1d1b;cursor:pointer}.opt b{color:#D94F3D;margin-right:4px}.opt:disabled{cursor:default}.opt.dg{border-color:#1E6B3A;background:#E3F1E7}.opt.yn{border-color:#B3261E;background:#FBE9E7}.score button{font:inherit;font-size:14px;margin-left:10px;padding:4px 10px;border-radius:8px;border:0;background:#fff;color:#1E4D4A;cursor:pointer}
